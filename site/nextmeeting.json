@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "next_meeting": {
   "date": "2026-12-17",
   "projection": true,
   "quiet_start": "2026-12-10",
   "window": [
    "2026-10-29",
-   "2026-12-02"
+   "2026-12-03"
   ],
   "last_decision": 0,
   "last_decision_date": "2026-10-29"
@@ -14,29 +14,29 @@
  "headline": {
   "model": "Selected (significance-checked)",
   "probs": {
-   "cut_large": 0.0016,
-   "cut": 0.0191,
-   "hold": 0.1334,
-   "hike": 0.7799,
-   "hike_large": 0.0659
+   "cut_large": 0.001,
+   "cut": 0.0153,
+   "hold": 0.1022,
+   "hike": 0.8263,
+   "hike_large": 0.0553
   },
   "probs3": {
-   "cut": 0.0207,
-   "hold": 0.1334,
-   "hike": 0.8459
+   "cut": 0.0163,
+   "hold": 0.1022,
+   "hike": 0.8815
   },
   "range80": {
    "cut": [
-    0.008,
-    0.053
+    0.006,
+    0.043
    ],
    "hold": [
-    0.057,
-    0.421
+    0.045,
+    0.349
    ],
    "hike": [
-    0.525,
-    0.931
+    0.606,
+    0.946
    ]
   }
  },
@@ -126,11 +126,11 @@
    },
    {
     "group": "hawkishness shift",
-    "log_loss": 0.3252,
-    "change": 0.0202,
+    "log_loss": 0.3254,
+    "change": 0.0203,
     "ci95": [
-     0.001,
-     0.043
+     0.0011,
+     0.0433
     ],
     "kept": false
    }
@@ -293,9 +293,9 @@
     "p_slow"
    ],
    "probs": {
-    "cut": 0.0286,
-    "hold": 0.4119,
-    "hike": 0.5595
+    "cut": 0.0208,
+    "hold": 0.2734,
+    "hike": 0.7057
    },
    "n": 121,
    "log_loss": 0.408,
@@ -334,9 +334,9 @@
     "m_dy1"
    ],
    "probs": {
-    "cut": 0.0174,
-    "hold": 0.8551,
-    "hike": 0.1275
+    "cut": 0.0146,
+    "hold": 0.8299,
+    "hike": 0.1555
    },
    "n": 121,
    "log_loss": 0.517,
@@ -349,9 +349,9 @@
    "name": "Symmetric (move, then direction)",
    "features": "symmetric",
    "probs": {
-    "cut": 0.0622,
-    "hold": 0.0782,
-    "hike": 0.8597
+    "cut": 0.0543,
+    "hold": 0.0638,
+    "hike": 0.8818
    },
    "n": 121,
    "log_loss": 0.323,
@@ -369,16 +369,16 @@
     "cyc_down"
    ],
    "probs": {
-    "cut": 0.0644,
-    "hold": 0.302,
-    "hike": 0.6336
+    "cut": 0.0676,
+    "hold": 0.3056,
+    "hike": 0.6268
    },
    "n": 121,
    "log_loss": 0.571,
    "brier": 0.345,
    "accuracy": 0.769,
    "n_turn": 24,
-   "log_loss_turn": 1.4
+   "log_loss_turn": 1.399
   },
   {
    "name": "Inflation vs projections",
@@ -389,9 +389,9 @@
     "cyc_down"
    ],
    "probs": {
-    "cut": 0.0334,
-    "hold": 0.127,
-    "hike": 0.8396
+    "cut": 0.0375,
+    "hold": 0.1561,
+    "hike": 0.8064
    },
    "n": 121,
    "log_loss": 0.545,
@@ -423,9 +423,9 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.0089,
-    "hold": 0.0453,
-    "hike": 0.9458
+    "cut": 0.0062,
+    "hold": 0.0352,
+    "hike": 0.9586
    },
    "n": 121,
    "log_loss": 0.426,
@@ -453,9 +453,9 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.0365,
-    "hold": 0.2081,
-    "hike": 0.7554
+    "cut": 0.0202,
+    "hold": 0.1189,
+    "hike": 0.8608
    },
    "n": 121,
    "log_loss": 0.417,
@@ -483,9 +483,9 @@
     "c_slow"
    ],
    "probs": {
-    "cut": 0.0207,
-    "hold": 0.1334,
-    "hike": 0.8459
+    "cut": 0.0163,
+    "hold": 0.1022,
+    "hike": 0.8815
    },
    "n": 121,
    "log_loss": 0.321,
@@ -763,25 +763,75 @@
       "no_signal": 0.0284
      },
      "quote": "Euro area risk-free rates had stabilised and, at longer tenors, had even declined since the September meeting, while US rates had risen across maturities on the back of higher real rates. … On the one hand, high current inflation and elevated short‑term inflation expectations were seen as implying lower real interest rates at shorter maturities and a more accommodative policy stance than nominal rates alone would suggest, despite the tightening in overall financial conditions."
+    },
+    {
+     "date": "2026-12-02",
+     "speaker": "Philip R. Lane",
+     "inst": "European Central Bank",
+     "type": "speech",
+     "title": "The euro yield curve: 2026 versus 2019",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+     "score": 1.67,
+     "next": {
+      "larger_hike": 0.0037,
+      "hike": 0.0103,
+      "hold": 0.0293,
+      "cut": 0.0033,
+      "larger_cut": 0.002,
+      "no_signal": 0.9513
+     },
+     "pace": {
+      "accelerate": 0.0109,
+      "maintain": 0.0324,
+      "slow_or_pause": 0.027,
+      "end_or_reverse": 0.0109,
+      "no_signal": 0.9187
+     },
+     "quote": "Shadow rate models were designed for the years when policy rates sat at the lower bound, but the lower-bound constraint incorporated in those models matters less once rates are well away from it. … The first episode: the pandemic and the lower bound in 2020 and 2021 The decline in r* brought short rates closer to their effective lower bound, limiting the room to cut policy rates further (Chart 5, Panel a)."
+    },
+    {
+     "date": "2026-12-02",
+     "speaker": "Philip R. Lane",
+     "inst": "European Central Bank",
+     "type": "interview",
+     "title": "Interview with Die Zeit",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+     "score": 1.71,
+     "next": {
+      "larger_hike": 0.0116,
+      "hike": 0.9766,
+      "hold": 0.0074,
+      "cut": 0.0013,
+      "larger_cut": 0.0005,
+      "no_signal": 0.0026
+     },
+     "pace": {
+      "accelerate": 0.078,
+      "maintain": 0.8192,
+      "slow_or_pause": 0.0817,
+      "end_or_reverse": 0.0104,
+      "no_signal": 0.0107
+     },
+     "quote": "Do you have to raise rates by more than usual, that is by half a percentage point instead of a quarter of a percentage point? … Unless there are surprising changes, I think it would be prudent to hike at the next meeting."
     }
    ],
-   "g_up": 0.32289999999999996,
-   "g_down": 0.009025,
-   "g_hold": 0.056075,
-   "p_acc": 0.055224999999999996,
-   "p_slow": 0.05777500000000001,
-   "n": 4
+   "g_up": 0.38230000000000003,
+   "g_down": 0.007200000000000001,
+   "g_hold": 0.043500000000000004,
+   "p_acc": 0.05163333333333333,
+   "p_slow": 0.06018333333333333,
+   "n": 6
   },
   "hawk": {
-   "level": 2.02,
-   "change": 0.03
+   "level": 1.91,
+   "change": -0.08
   },
   "inflation": {
    "proj_date": "2026-09-10",
-   "d_be": -0.524,
+   "d_be": -0.452,
    "isin": "DE0001030559",
    "maturity": "2030-04-15",
-   "be_now": 1.832,
+   "be_now": 1.904,
    "be_at_proj": 2.356,
    "series": [
     [
@@ -1363,6 +1413,10 @@
     [
      "2026-12-01",
      1.832
+    ],
+    [
+     "2026-12-02",
+     1.904
     ]
    ],
    "proj": {

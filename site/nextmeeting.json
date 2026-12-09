@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "next_meeting": {
   "date": "2026-12-17",
   "projection": true,
   "quiet_start": "2026-12-10",
   "window": [
    "2026-10-29",
-   "2026-12-08"
+   "2026-12-09"
   ],
   "last_decision": 0,
   "last_decision_date": "2026-10-29"
@@ -14,29 +14,29 @@
  "headline": {
   "model": "Selected (significance-checked)",
   "probs": {
-   "cut_large": 0.0008,
-   "cut": 0.0132,
-   "hold": 0.0881,
-   "hike": 0.8459,
-   "hike_large": 0.0519
+   "cut_large": 0.0007,
+   "cut": 0.0113,
+   "hold": 0.08,
+   "hike": 0.8574,
+   "hike_large": 0.0507
   },
   "probs3": {
-   "cut": 0.014,
-   "hold": 0.0881,
-   "hike": 0.8979
+   "cut": 0.0119,
+   "hold": 0.08,
+   "hike": 0.9081
   },
   "range80": {
    "cut": [
-    0.006,
-    0.041
+    0.005,
+    0.034
    ],
    "hold": [
-    0.04,
-    0.304
+    0.037,
+    0.28
    ],
    "hike": [
-    0.658,
-    0.953
+    0.694,
+    0.956
    ]
   }
  },
@@ -126,11 +126,11 @@
    },
    {
     "group": "hawkishness shift",
-    "log_loss": 0.3252,
-    "change": 0.0202,
+    "log_loss": 0.3251,
+    "change": 0.0201,
     "ci95": [
-     0.0008,
-     0.0432
+     0.0007,
+     0.0431
     ],
     "kept": false
    }
@@ -293,9 +293,9 @@
     "p_slow"
    ],
    "probs": {
-    "cut": 0.0165,
-    "hold": 0.2033,
-    "hike": 0.7802
+    "cut": 0.0133,
+    "hold": 0.1651,
+    "hike": 0.8216
    },
    "n": 121,
    "log_loss": 0.408,
@@ -334,9 +334,9 @@
     "m_dy1"
    ],
    "probs": {
-    "cut": 0.0187,
-    "hold": 0.8567,
-    "hike": 0.1246
+    "cut": 0.0203,
+    "hold": 0.8675,
+    "hike": 0.1122
    },
    "n": 121,
    "log_loss": 0.517,
@@ -349,9 +349,9 @@
    "name": "Symmetric (move, then direction)",
    "features": "symmetric",
    "probs": {
-    "cut": 0.0522,
-    "hold": 0.0597,
-    "hike": 0.8881
+    "cut": 0.0511,
+    "hold": 0.0564,
+    "hike": 0.8926
    },
    "n": 121,
    "log_loss": 0.323,
@@ -369,9 +369,9 @@
     "cyc_down"
    ],
    "probs": {
-    "cut": 0.063,
-    "hold": 0.3038,
-    "hike": 0.6331
+    "cut": 0.0622,
+    "hold": 0.3029,
+    "hike": 0.6349
    },
    "n": 121,
    "log_loss": 0.571,
@@ -389,9 +389,9 @@
     "cyc_down"
    ],
    "probs": {
-    "cut": 0.031,
-    "hold": 0.1125,
-    "hike": 0.8565
+    "cut": 0.0301,
+    "hold": 0.1069,
+    "hike": 0.863
    },
    "n": 121,
    "log_loss": 0.545,
@@ -423,9 +423,9 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.0062,
-    "hold": 0.0334,
-    "hike": 0.9604
+    "cut": 0.0057,
+    "hold": 0.0318,
+    "hike": 0.9625
    },
    "n": 121,
    "log_loss": 0.426,
@@ -453,9 +453,9 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.0197,
-    "hold": 0.0969,
-    "hike": 0.8834
+    "cut": 0.0158,
+    "hold": 0.081,
+    "hike": 0.9032
    },
    "n": 121,
    "log_loss": 0.417,
@@ -483,9 +483,9 @@
     "c_slow"
    ],
    "probs": {
-    "cut": 0.014,
-    "hold": 0.0881,
-    "hike": 0.8979
+    "cut": 0.0119,
+    "hold": 0.08,
+    "hike": 0.9081
    },
    "n": 121,
    "log_loss": 0.321,
@@ -838,25 +838,50 @@
       "no_signal": 0.0103
      },
      "quote": "You stated very clearly that, barring any data surprises, you would like to raise rates in December, from 2.50 per cent to 2.75 per cent. … If we carry out a further increase in December, this would mean that the interest rate would have risen by 0.75 percentage points."
+    },
+    {
+     "date": "2026-12-09",
+     "speaker": "Joachim Nagel",
+     "inst": "Deutsche Bundesbank",
+     "type": "interview",
+     "title": "Have you done a good job, Mr Nagel?",
+     "url": "https://www.bundesbank.de/en/press/interviews/have-you-done-a-good-job-mr-nagel--1018234",
+     "score": 2.31,
+     "next": {
+      "larger_hike": 0.0218,
+      "hike": 0.8489,
+      "hold": 0.0449,
+      "cut": 0.0051,
+      "larger_cut": 0.002,
+      "no_signal": 0.0773
+     },
+     "pace": {
+      "accelerate": 0.1529,
+      "maintain": 0.6212,
+      "slow_or_pause": 0.1018,
+      "end_or_reverse": 0.0352,
+      "no_signal": 0.0889
+     },
+     "quote": "Interview with WirtschaftsWoche The interview was conducted by Henrike Adamsen and Maja Brankovic Translation: Deutsche Bundesbank Joachim Nagel, back in January it seemed we were heading into a relaxed 2026 – the ECB was aiming to keep interest rates stable. … Since this June, we have had to raise rates again, and for good reason."
     }
    ],
-   "g_up": 0.4676571428571429,
-   "g_down": 0.0068000000000000005,
-   "g_hold": 0.038585714285714286,
-   "p_acc": 0.050499999999999996,
-   "p_slow": 0.05771428571428571,
-   "n": 7
+   "g_up": 0.5180374999999999,
+   "g_down": 0.0068375,
+   "g_hold": 0.039375,
+   "p_acc": 0.0633,
+   "p_slow": 0.067625,
+   "n": 8
   },
   "hawk": {
-   "level": 2.06,
-   "change": 0.09
+   "level": 2.09,
+   "change": 0.12
   },
   "inflation": {
    "proj_date": "2026-09-10",
-   "d_be": -0.567,
+   "d_be": -0.585,
    "isin": "DE0001030559",
    "maturity": "2030-04-15",
-   "be_now": 1.789,
+   "be_now": 1.771,
    "be_at_proj": 2.356,
    "series": [
     [
@@ -1458,6 +1483,10 @@
     [
      "2026-12-08",
      1.789
+    ],
+    [
+     "2026-12-09",
+     1.771
     ]
    ],
    "proj": {

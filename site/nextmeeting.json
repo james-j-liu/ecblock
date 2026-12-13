@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "next_meeting": {
   "date": "2026-12-17",
   "projection": true,
@@ -106,10 +106,10 @@
    },
    {
     "group": "inflation vs projections",
-    "log_loss": 0.313,
-    "change": 0.008,
+    "log_loss": 0.3135,
+    "change": 0.0085,
     "ci95": [
-     -0.0072,
+     -0.006,
      0.0236
     ],
     "kept": false
@@ -389,16 +389,16 @@
     "cyc_down"
    ],
    "probs": {
-    "cut": 0.0281,
-    "hold": 0.0987,
-    "hike": 0.8732
+    "cut": 0.0294,
+    "hold": 0.1031,
+    "hike": 0.8675
    },
    "n": 121,
-   "log_loss": 0.552,
-   "brier": 0.311,
+   "log_loss": 0.545,
+   "brier": 0.312,
    "accuracy": 0.802,
    "n_turn": 24,
-   "log_loss_turn": 1.352
+   "log_loss_turn": 1.317
   },
   {
    "name": "Combined",
@@ -423,16 +423,16 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.0062,
-    "hold": 0.0309,
-    "hike": 0.9629
+    "cut": 0.0057,
+    "hold": 0.0317,
+    "hike": 0.9626
    },
    "n": 121,
-   "log_loss": 0.425,
-   "brier": 0.25,
-   "accuracy": 0.851,
+   "log_loss": 0.426,
+   "brier": 0.249,
+   "accuracy": 0.835,
    "n_turn": 24,
-   "log_loss_turn": 1.156
+   "log_loss_turn": 1.177
   },
   {
    "name": "Combined without pace",
@@ -453,16 +453,16 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.0191,
-    "hold": 0.0767,
-    "hike": 0.9042
+    "cut": 0.016,
+    "hold": 0.0802,
+    "hike": 0.9037
    },
    "n": 121,
-   "log_loss": 0.418,
-   "brier": 0.239,
-   "accuracy": 0.843,
+   "log_loss": 0.417,
+   "brier": 0.237,
+   "accuracy": 0.835,
    "n_turn": 24,
-   "log_loss_turn": 1.159
+   "log_loss_turn": 1.175
   },
   {
    "name": "Selected (significance-checked)",

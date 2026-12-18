@@ -1,84 +1,84 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "next_meeting": {
-  "date": "2026-12-17",
-  "projection": true,
-  "quiet_start": "2026-12-10",
+  "date": "2027-02-04",
+  "projection": false,
+  "quiet_start": "2027-01-28",
   "window": [
-   "2026-10-29",
-   "2026-12-10"
+   "2026-12-17",
+   "2026-12-18"
   ],
-  "last_decision": 0,
-  "last_decision_date": "2026-10-29"
+  "last_decision": 25,
+  "last_decision_date": "2026-12-17"
  },
  "headline": {
   "model": "Selected (significance-checked)",
   "probs": {
-   "cut_large": 0.0007,
-   "cut": 0.0113,
-   "hold": 0.08,
-   "hike": 0.8574,
-   "hike_large": 0.0507
+   "cut_large": 0.0014,
+   "cut": 0.0434,
+   "hold": 0.9335,
+   "hike": 0.021,
+   "hike_large": 0.0007
   },
   "probs3": {
-   "cut": 0.0119,
-   "hold": 0.08,
-   "hike": 0.9081
+   "cut": 0.0448,
+   "hold": 0.9335,
+   "hike": 0.0217
   },
   "range80": {
    "cut": [
-    0.005,
-    0.034
+    0.019,
+    0.09
    ],
    "hold": [
-    0.037,
-    0.28
+    0.862,
+    0.971
    ],
    "hike": [
-    0.694,
-    0.956
+    0.006,
+    0.059
    ]
   }
  },
  "selection": {
   "baseline": "repeat the last decision",
-  "baseline_log_loss": 0.5672,
-  "n": 121,
+  "baseline_log_loss": 0.5957,
+  "n": 122,
   "core": {
-   "log_loss": 0.305,
-   "change": -0.2621,
+   "log_loss": 0.3055,
+   "change": -0.2902,
    "ci95": [
-    -0.4157,
-    -0.118
+    -0.4424,
+    -0.1341
    ],
    "significant": true,
    "groups": [
     {
      "group": "member guidance",
-     "contribution": 0.004,
+     "contribution": 0.0003,
      "ci95": [
-      -0.0665,
-      0.0741
+      -0.0674,
+      0.0708
      ],
      "significant_alone": false
     },
     {
      "group": "council guidance",
-     "contribution": -0.0671,
+     "contribution": -0.0669,
      "ci95": [
-      -0.1507,
-      0.0255
+      -0.1453,
+      0.0179
      ],
      "significant_alone": false
     }
    ],
    "realtime": {
-    "baseline_log_loss": 0.5699,
-    "log_loss": 0.3207,
-    "change": -0.2492,
+    "baseline_log_loss": 0.5909,
+    "log_loss": 0.3189,
+    "change": -0.2721,
     "ci95": [
-     -0.4202,
-     -0.0863
+     -0.4429,
+     -0.1063
     ],
     "significant": true
    }
@@ -86,50 +86,50 @@
   "addons": [
    {
     "group": "market pricing",
-    "log_loss": 0.3281,
-    "change": 0.0231,
+    "log_loss": 0.328,
+    "change": 0.0224,
     "ci95": [
-     0.0018,
-     0.0482
+     0.0013,
+     0.0477
     ],
     "kept": false
    },
    {
     "group": "pace",
-    "log_loss": 0.3437,
-    "change": 0.0386,
+    "log_loss": 0.3366,
+    "change": 0.0311,
     "ci95": [
-     0.0075,
-     0.077
+     -0.0017,
+     0.069
     ],
     "kept": false
    },
    {
     "group": "inflation vs projections",
-    "log_loss": 0.3135,
-    "change": 0.0085,
+    "log_loss": 0.3138,
+    "change": 0.0082,
     "ci95": [
-     -0.006,
-     0.0236
+     -0.0065,
+     0.0229
     ],
     "kept": false
    },
    {
     "group": "inertia (first move, pause, run length)",
-    "log_loss": 0.3603,
-    "change": 0.0553,
+    "log_loss": 0.3648,
+    "change": 0.0593,
     "ci95": [
-     0.0121,
-     0.1031
+     0.0177,
+     0.1098
     ],
     "kept": false
    },
    {
     "group": "hawkishness shift",
-    "log_loss": 0.3251,
-    "change": 0.0201,
+    "log_loss": 0.3252,
+    "change": 0.0197,
     "ci95": [
-     0.0007,
+     0.0004,
      0.0431
     ],
     "kept": false
@@ -151,14 +151,14 @@
    "c_hold",
    "c_slow"
   ],
-  "log_loss": 0.305
+  "log_loss": 0.3055
  },
  "calibration": [
   {
    "band": "0%–80%",
-   "n": 18,
-   "stated": 0.68,
-   "right": 0.611
+   "n": 19,
+   "stated": 0.684,
+   "right": 0.632
   },
   {
    "band": "80%–95%",
@@ -184,11 +184,12 @@
    "n": 7
   },
   "after_pause": {
-   "p": 0.2,
-   "n": 15
+   "p": 0.25,
+   "n": 16
   },
-  "mean_run": 2.0,
+  "mean_run": 1.94,
   "runs": [
+   1,
    1,
    1,
    1,
@@ -217,11 +218,12 @@
     "n": 5
    },
    "after_pause": {
-    "p": 0.429,
-    "n": 7
+    "p": 0.5,
+    "n": 8
    },
-   "mean_run": 2.88,
+   "mean_run": 2.67,
    "runs": [
+    1,
     1,
     1,
     1,
@@ -233,13 +235,13 @@
    ]
   },
   "now": {
-   "last_up": 0,
+   "last_up": 1,
    "last_down": 0,
    "first_up": 0,
    "first_down": 0,
-   "paused_up": 1,
+   "paused_up": 0,
    "paused_down": 0,
-   "run_len": 0.0
+   "run_len": 1.0
   }
  },
  "approaches": [
@@ -247,16 +249,16 @@
    "name": "Base rate",
    "features": [],
    "probs": {
-    "cut": 0.1195,
-    "hold": 0.7862,
-    "hike": 0.0943
+    "cut": 0.1188,
+    "hold": 0.7812,
+    "hike": 0.1
    },
-   "n": 121,
-   "log_loss": 0.699,
-   "brier": 0.376,
-   "accuracy": 0.777,
-   "n_turn": 24,
-   "log_loss_turn": 1.316
+   "n": 122,
+   "log_loss": 0.712,
+   "brier": 0.384,
+   "accuracy": 0.77,
+   "n_turn": 25,
+   "log_loss_turn": 1.357
   },
   {
    "name": "Pace (cycle dummy)",
@@ -269,16 +271,16 @@
     "early_down"
    ],
    "probs": {
-    "cut": 0.0206,
-    "hold": 0.2225,
-    "hike": 0.7569
+    "cut": 0.0148,
+    "hold": 0.9679,
+    "hike": 0.0173
    },
-   "n": 121,
-   "log_loss": 0.56,
-   "brier": 0.293,
-   "accuracy": 0.818,
-   "n_turn": 24,
-   "log_loss_turn": 1.49
+   "n": 122,
+   "log_loss": 0.558,
+   "brier": 0.292,
+   "accuracy": 0.82,
+   "n_turn": 25,
+   "log_loss_turn": 1.441
   },
   {
    "name": "Member guidance",
@@ -293,16 +295,16 @@
     "p_slow"
    ],
    "probs": {
-    "cut": 0.0133,
-    "hold": 0.1651,
-    "hike": 0.8216
+    "cut": 0.1,
+    "hold": 0.8726,
+    "hike": 0.0274
    },
-   "n": 121,
-   "log_loss": 0.408,
-   "brier": 0.224,
-   "accuracy": 0.86,
-   "n_turn": 24,
-   "log_loss_turn": 1.15
+   "n": 122,
+   "log_loss": 0.407,
+   "brier": 0.223,
+   "accuracy": 0.861,
+   "n_turn": 25,
+   "log_loss_turn": 1.112
   },
   {
    "name": "Council guidance",
@@ -313,16 +315,16 @@
     "c_slow"
    ],
    "probs": {
-    "cut": 0.025,
-    "hold": 0.1122,
-    "hike": 0.8628
+    "cut": 0.1684,
+    "hold": 0.743,
+    "hike": 0.0886
    },
-   "n": 121,
-   "log_loss": 0.27,
-   "brier": 0.151,
-   "accuracy": 0.884,
-   "n_turn": 24,
-   "log_loss_turn": 0.691
+   "n": 122,
+   "log_loss": 0.269,
+   "brier": 0.15,
+   "accuracy": 0.885,
+   "n_turn": 25,
+   "log_loss_turn": 0.669
   },
   {
    "name": "Market pricing (1y/2y Bund vs deposit rate)",
@@ -334,31 +336,31 @@
     "m_dy1"
    ],
    "probs": {
-    "cut": 0.0188,
-    "hold": 0.8559,
-    "hike": 0.1253
+    "cut": 0.0072,
+    "hold": 0.3679,
+    "hike": 0.625
    },
-   "n": 121,
-   "log_loss": 0.517,
-   "brier": 0.311,
-   "accuracy": 0.785,
-   "n_turn": 24,
-   "log_loss_turn": 1.215
+   "n": 122,
+   "log_loss": 0.53,
+   "brier": 0.32,
+   "accuracy": 0.779,
+   "n_turn": 25,
+   "log_loss_turn": 1.249
   },
   {
    "name": "Symmetric (move, then direction)",
    "features": "symmetric",
    "probs": {
-    "cut": 0.0511,
-    "hold": 0.0564,
-    "hike": 0.8926
+    "cut": 0.0334,
+    "hold": 0.8301,
+    "hike": 0.1364
    },
-   "n": 121,
-   "log_loss": 0.323,
-   "brier": 0.171,
+   "n": 122,
+   "log_loss": 0.321,
+   "brier": 0.169,
    "accuracy": 0.893,
-   "n_turn": 24,
-   "log_loss_turn": 0.827
+   "n_turn": 25,
+   "log_loss_turn": 0.799
   },
   {
    "name": "Hawkishness shift",
@@ -369,16 +371,16 @@
     "cyc_down"
    ],
    "probs": {
-    "cut": 0.0622,
-    "hold": 0.3029,
-    "hike": 0.6349
+    "cut": 0.0868,
+    "hold": 0.8197,
+    "hike": 0.0935
    },
-   "n": 121,
-   "log_loss": 0.571,
-   "brier": 0.345,
-   "accuracy": 0.769,
-   "n_turn": 24,
-   "log_loss_turn": 1.398
+   "n": 122,
+   "log_loss": 0.57,
+   "brier": 0.344,
+   "accuracy": 0.77,
+   "n_turn": 25,
+   "log_loss_turn": 1.361
   },
   {
    "name": "Inflation vs projections",
@@ -389,16 +391,16 @@
     "cyc_down"
    ],
    "probs": {
-    "cut": 0.0294,
-    "hold": 0.1031,
-    "hike": 0.8675
+    "cut": 0.0647,
+    "hold": 0.5725,
+    "hike": 0.3628
    },
-   "n": 121,
-   "log_loss": 0.545,
-   "brier": 0.312,
-   "accuracy": 0.802,
-   "n_turn": 24,
-   "log_loss_turn": 1.317
+   "n": 122,
+   "log_loss": 0.541,
+   "brier": 0.309,
+   "accuracy": 0.803,
+   "n_turn": 25,
+   "log_loss_turn": 1.27
   },
   {
    "name": "Combined",
@@ -423,16 +425,16 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.0057,
-    "hold": 0.0317,
-    "hike": 0.9626
+    "cut": 0.0069,
+    "hold": 0.9897,
+    "hike": 0.0034
    },
-   "n": 121,
-   "log_loss": 0.426,
-   "brier": 0.249,
-   "accuracy": 0.835,
-   "n_turn": 24,
-   "log_loss_turn": 1.177
+   "n": 122,
+   "log_loss": 0.423,
+   "brier": 0.247,
+   "accuracy": 0.836,
+   "n_turn": 25,
+   "log_loss_turn": 1.132
   },
   {
    "name": "Combined without pace",
@@ -453,16 +455,16 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.016,
-    "hold": 0.0802,
-    "hike": 0.9037
+    "cut": 0.0375,
+    "hold": 0.9459,
+    "hike": 0.0166
    },
-   "n": 121,
-   "log_loss": 0.417,
-   "brier": 0.237,
-   "accuracy": 0.835,
-   "n_turn": 24,
-   "log_loss_turn": 1.175
+   "n": 122,
+   "log_loss": 0.414,
+   "brier": 0.235,
+   "accuracy": 0.836,
+   "n_turn": 25,
+   "log_loss_turn": 1.133
   },
   {
    "name": "Selected (significance-checked)",
@@ -483,27 +485,27 @@
     "c_slow"
    ],
    "probs": {
-    "cut": 0.0119,
-    "hold": 0.08,
-    "hike": 0.9081
+    "cut": 0.0448,
+    "hold": 0.9335,
+    "hike": 0.0217
    },
-   "n": 121,
-   "log_loss": 0.321,
-   "brier": 0.183,
-   "accuracy": 0.86,
-   "n_turn": 24,
-   "log_loss_turn": 0.705
+   "n": 122,
+   "log_loss": 0.319,
+   "brier": 0.182,
+   "accuracy": 0.861,
+   "n_turn": 25,
+   "log_loss_turn": 0.68
   }
  ],
  "signals": {
   "pace": {
    "dir": 1,
-   "n_cycle": 2,
+   "n_cycle": 3,
    "gap": 2,
-   "since": 2,
+   "since": 1,
    "established": 1,
-   "due": 1,
-   "early": 0,
+   "due": 0,
+   "early": 1,
    "moves": [
     [
      "2022-07-21",
@@ -584,586 +586,85 @@
     [
      "2026-09-10",
      25
+    ],
+    [
+     "2026-12-17",
+     25
     ]
    ]
   },
   "guidance": {
    "docs": [
     {
-     "date": "2026-10-29",
+     "date": "2026-12-17",
      "speaker": "ECB Governing Council — statement",
      "inst": "European Central Bank",
      "type": "council",
      "title": "Monetary policy statement (with Q&A) — Statement",
-     "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261029~5c5ffe99e5.en.html",
-     "score": 1.67,
+     "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+     "score": 2.79,
      "next": {
-      "larger_hike": 0.0092,
-      "hike": 0.0598,
-      "hold": 0.1349,
-      "cut": 0.0064,
-      "larger_cut": 0.0035,
-      "no_signal": 0.7864
+      "larger_hike": 0.0071,
+      "hike": 0.1122,
+      "hold": 0.052,
+      "cut": 0.0057,
+      "larger_cut": 0.0029,
+      "no_signal": 0.8201
      },
      "pace": {
-      "accelerate": 0.0122,
-      "maintain": 0.087,
-      "slow_or_pause": 0.1876,
-      "end_or_reverse": 0.0171,
-      "no_signal": 0.6961
+      "accelerate": 0.0141,
+      "maintain": 0.1267,
+      "slow_or_pause": 0.0391,
+      "end_or_reverse": 0.0115,
+      "no_signal": 0.8086
      },
-     "quote": "We will follow a data-dependent and meeting-by-meeting approach to determining the appropriate monetary policy stance. … More volatile and risk-averse financial markets, together with higher long-term interest rates, could weigh on demand and thereby lower inflation as well."
+     "quote": "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points. … We will follow a data-dependent and meeting-by-meeting approach to determining the appropriate monetary policy stance."
     },
     {
-     "date": "2026-10-29",
+     "date": "2026-12-17",
      "speaker": "ECB Governing Council — press conference Q&A",
      "inst": "European Central Bank",
      "type": "council",
      "title": "Monetary policy statement (with Q&A) — Q&A",
-     "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261029~5c5ffe99e5.en.html",
-     "score": 2.44,
+     "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+     "score": 2.38,
      "next": {
-      "larger_hike": 0.0101,
-      "hike": 0.6912,
-      "hold": 0.1133,
-      "cut": 0.005,
-      "larger_cut": 0.0024,
-      "no_signal": 0.178
-     },
-     "pace": {
-      "accelerate": 0.0402,
-      "maintain": 0.2807,
-      "slow_or_pause": 0.6054,
-      "end_or_reverse": 0.0186,
-      "no_signal": 0.0551
-     },
-     "quote": "So energy prices have increased inflation, long-term financing costs have qualified the magnitude of that increase, and it's in those circumstances – which we will be very attentive to in the weeks to come, and with another special focus on underlying inflation – that we will make our decision in December. … I would like to know if this no-hiking thing, because of tighter financial conditions in the markets, is one thing only for this meeting, or if it will happen to continue throughout November, the ECB could not hike or keep interest rates unchanged again because of that?"
-    },
-    {
-     "date": "2026-11-05",
-     "speaker": "Isabel Schnabel",
-     "inst": "European Central Bank",
-     "type": "speech",
-     "title": "Navigating stormy waters: reflections on monetary policy",
-     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261105_1~5e97d9d5a0.en.html",
-     "score": 2.77,
-     "next": {
-      "larger_hike": 0.0096,
-      "hike": 0.061,
-      "hold": 0.08,
-      "cut": 0.0056,
+      "larger_hike": 0.0045,
+      "hike": 0.0444,
+      "hold": 0.1048,
+      "cut": 0.004,
       "larger_cut": 0.0035,
-      "no_signal": 0.8403
+      "no_signal": 0.8388
      },
      "pace": {
-      "accelerate": 0.0182,
-      "maintain": 0.0632,
-      "slow_or_pause": 0.0367,
-      "end_or_reverse": 0.0124,
-      "no_signal": 0.8695
+      "accelerate": 0.009,
+      "maintain": 0.1906,
+      "slow_or_pause": 0.1741,
+      "end_or_reverse": 0.009,
+      "no_signal": 0.6174
      },
-     "quote": "[ 1 ] We have moved from a world in which inflation was persistently too low to one marked by recurrent inflationary shocks; from a historically accommodative monetary policy stance to the fastest tightening cycle in the history of the ECB; and from a deeply integrated global economy to one increasingly shaped by fragmentation and geopolitical tensions. … Policy rates can be adjusted swiftly at each meeting, whereas large-scale asset purchases continue to provide monetary accommodation long after the purchases themselves have ended (Slide 6, right-hand side)."
-    },
-    {
-     "date": "2026-11-07",
-     "speaker": "Christine Lagarde",
-     "inst": "European Central Bank",
-     "type": "interview",
-     "title": "Interview with Yomiuri Shimbun",
-     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html",
-     "score": 1.68,
-     "next": {
-      "larger_hike": 0.0158,
-      "hike": 0.305,
-      "hold": 0.1128,
-      "cut": 0.0123,
-      "larger_cut": 0.0052,
-      "no_signal": 0.5489
-     },
-     "pace": {
-      "accelerate": 0.0228,
-      "maintain": 0.2999,
-      "slow_or_pause": 0.0926,
-      "end_or_reverse": 0.0199,
-      "no_signal": 0.5648
-     },
-     "quote": "Long-term interest rates are also higher. … So, learning from this, do you think there is a need for an interest rate hike before any secondary effects become apparent?"
-    },
-    {
-     "date": "2026-11-18",
-     "speaker": "Joachim Nagel",
-     "inst": "Deutsche Bundesbank",
-     "type": "interview",
-     "title": "“Turn the interest rate screw”",
-     "url": "https://www.bundesbank.de/en/press/interviews/-turn-the-interest-rate-screw--964984",
-     "score": 2.29,
-     "next": {
-      "larger_hike": 0.0631,
-      "hike": 0.8308,
-      "hold": 0.0213,
-      "cut": 0.0038,
-      "larger_cut": 0.0018,
-      "no_signal": 0.0791
-     },
-     "pace": {
-      "accelerate": 0.177,
-      "maintain": 0.7187,
-      "slow_or_pause": 0.0456,
-      "end_or_reverse": 0.0131,
-      "no_signal": 0.0456
-     },
-     "quote": "“Turn the interest rate screw” Interview with tagesschau.de The Interview was conducted by Steffen Clement from Hessischer Rundfunk for “plusminus”, a business programme on German TV. … Possibly, we’ll have to act again on that front and turn the interest rate screw."
-    },
-    {
-     "date": "2026-11-24",
-     "speaker": "Boris Vujčić",
-     "inst": "European Central Bank",
-     "type": "speech",
-     "title": "Resilience in an age of shocks: lessons from central and eastern Europe",
-     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-     "score": 1.32,
-     "next": {
-      "larger_hike": 0.0014,
-      "hike": 0.0049,
-      "hold": 0.0102,
-      "cut": 0.0026,
-      "larger_cut": 0.0013,
-      "no_signal": 0.9796
-     },
-     "pace": {
-      "accelerate": 0.0029,
-      "maintain": 0.0111,
-      "slow_or_pause": 0.0066,
-      "end_or_reverse": 0.0042,
-      "no_signal": 0.9752
-     },
-     "quote": "When we look at fiscal flows, budget deficits have increased across much of the region in recent years, reflecting a combination of higher social and investment spending, rising public sector wage bills, higher interest rate expenditure and, increasingly, greater defence spending. … [ 10 ] At the same time, geopolitical tensions can disrupt key trade routes and increase the costs and uncertainty associated with complex global value chains."
-    },
-    {
-     "date": "2026-11-26",
-     "speaker": "ECB Governing Council — account",
-     "inst": "European Central Bank",
-     "type": "council",
-     "title": "Account: Meeting of 28-29 October 2026",
-     "url": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-     "score": 1.7,
-     "next": {
-      "larger_hike": 0.0063,
-      "hike": 0.795,
-      "hold": 0.1363,
-      "cut": 0.0029,
-      "larger_cut": 0.0018,
-      "no_signal": 0.0577
-     },
-     "pace": {
-      "accelerate": 0.0489,
-      "maintain": 0.2078,
-      "slow_or_pause": 0.7044,
-      "end_or_reverse": 0.0105,
-      "no_signal": 0.0284
-     },
-     "quote": "Euro area risk-free rates had stabilised and, at longer tenors, had even declined since the September meeting, while US rates had risen across maturities on the back of higher real rates. … On the one hand, high current inflation and elevated short‑term inflation expectations were seen as implying lower real interest rates at shorter maturities and a more accommodative policy stance than nominal rates alone would suggest, despite the tightening in overall financial conditions."
-    },
-    {
-     "date": "2026-12-02",
-     "speaker": "Philip R. Lane",
-     "inst": "European Central Bank",
-     "type": "speech",
-     "title": "The euro yield curve: 2026 versus 2019",
-     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-     "score": 1.67,
-     "next": {
-      "larger_hike": 0.0037,
-      "hike": 0.0103,
-      "hold": 0.0293,
-      "cut": 0.0033,
-      "larger_cut": 0.002,
-      "no_signal": 0.9513
-     },
-     "pace": {
-      "accelerate": 0.0109,
-      "maintain": 0.0324,
-      "slow_or_pause": 0.027,
-      "end_or_reverse": 0.0109,
-      "no_signal": 0.9187
-     },
-     "quote": "Shadow rate models were designed for the years when policy rates sat at the lower bound, but the lower-bound constraint incorporated in those models matters less once rates are well away from it. … The first episode: the pandemic and the lower bound in 2020 and 2021 The decline in r* brought short rates closer to their effective lower bound, limiting the room to cut policy rates further (Chart 5, Panel a)."
-    },
-    {
-     "date": "2026-12-02",
-     "speaker": "Philip R. Lane",
-     "inst": "European Central Bank",
-     "type": "interview",
-     "title": "Interview with Die Zeit",
-     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-     "score": 1.71,
-     "next": {
-      "larger_hike": 0.0116,
-      "hike": 0.9766,
-      "hold": 0.0074,
-      "cut": 0.0013,
-      "larger_cut": 0.0005,
-      "no_signal": 0.0026
-     },
-     "pace": {
-      "accelerate": 0.078,
-      "maintain": 0.8192,
-      "slow_or_pause": 0.0817,
-      "end_or_reverse": 0.0104,
-      "no_signal": 0.0107
-     },
-     "quote": "Do you have to raise rates by more than usual, that is by half a percentage point instead of a quarter of a percentage point? … Unless there are surprising changes, I think it would be prudent to hike at the next meeting."
-    },
-    {
-     "date": "2026-12-08",
-     "speaker": "Philip R. Lane",
-     "inst": "European Central Bank",
-     "type": "interview",
-     "title": "Interview with Le Monde",
-     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-     "score": 2.97,
-     "next": {
-      "larger_hike": 0.0225,
-      "hike": 0.9573,
-      "hold": 0.0091,
-      "cut": 0.0033,
-      "larger_cut": 0.0011,
-      "no_signal": 0.0068
-     },
-     "pace": {
-      "accelerate": 0.0437,
-      "maintain": 0.9032,
-      "slow_or_pause": 0.0333,
-      "end_or_reverse": 0.0096,
-      "no_signal": 0.0103
-     },
-     "quote": "You stated very clearly that, barring any data surprises, you would like to raise rates in December, from 2.50 per cent to 2.75 per cent. … If we carry out a further increase in December, this would mean that the interest rate would have risen by 0.75 percentage points."
-    },
-    {
-     "date": "2026-12-09",
-     "speaker": "Joachim Nagel",
-     "inst": "Deutsche Bundesbank",
-     "type": "interview",
-     "title": "Have you done a good job, Mr Nagel?",
-     "url": "https://www.bundesbank.de/en/press/interviews/have-you-done-a-good-job-mr-nagel--1018234",
-     "score": 2.31,
-     "next": {
-      "larger_hike": 0.0218,
-      "hike": 0.8489,
-      "hold": 0.0449,
-      "cut": 0.0051,
-      "larger_cut": 0.002,
-      "no_signal": 0.0773
-     },
-     "pace": {
-      "accelerate": 0.1529,
-      "maintain": 0.6212,
-      "slow_or_pause": 0.1018,
-      "end_or_reverse": 0.0352,
-      "no_signal": 0.0889
-     },
-     "quote": "Interview with WirtschaftsWoche The interview was conducted by Henrike Adamsen and Maja Brankovic Translation: Deutsche Bundesbank Joachim Nagel, back in January it seemed we were heading into a relaxed 2026 – the ECB was aiming to keep interest rates stable. … Since this June, we have had to raise rates again, and for good reason."
+     "quote": "I’m wondering, is an interest rate, or a deposit rate, at 2.75% sufficient to deliver that outcome, or is there maybe a feeling in the Governing Council that more tightening may be needed next year, especially considering that 2029 is also the very long end of the medium term, if you want? … that we should stick to the principle of the measured approach for the moment and that we should also decide meeting by meeting and be data-dependent."
     }
    ],
-   "g_up": 0.5180374999999999,
-   "g_down": 0.0068375,
-   "g_hold": 0.039375,
-   "p_acc": 0.0633,
-   "p_slow": 0.067625,
-   "n": 8
+   "g_up": 0.0,
+   "g_down": 0.0,
+   "g_hold": 0.0,
+   "p_acc": 0.0,
+   "p_slow": 0.0,
+   "n": 0
   },
   "hawk": {
-   "level": 2.09,
-   "change": 0.12
+   "level": 0.0,
+   "change": 0.0
   },
   "inflation": {
-   "proj_date": "2026-09-10",
-   "d_be": -0.663,
+   "proj_date": "2026-12-17",
+   "d_be": 0.076,
    "isin": "DE0001030559",
    "maturity": "2030-04-15",
-   "be_now": 1.693,
-   "be_at_proj": 2.356,
+   "be_now": 1.769,
+   "be_at_proj": 1.693,
    "series": [
-    [
-     "2026-05-13",
-     2.426
-    ],
-    [
-     "2026-05-14",
-     2.414
-    ],
-    [
-     "2026-05-15",
-     2.408
-    ],
-    [
-     "2026-05-18",
-     2.431
-    ],
-    [
-     "2026-05-19",
-     2.434
-    ],
-    [
-     "2026-05-20",
-     2.389
-    ],
-    [
-     "2026-05-21",
-     2.312
-    ],
-    [
-     "2026-05-22",
-     2.287
-    ],
-    [
-     "2026-05-25",
-     2.183
-    ],
-    [
-     "2026-05-26",
-     2.177
-    ],
-    [
-     "2026-05-27",
-     2.123
-    ],
-    [
-     "2026-05-28",
-     2.136
-    ],
-    [
-     "2026-05-29",
-     2.088
-    ],
-    [
-     "2026-06-01",
-     2.079
-    ],
-    [
-     "2026-06-02",
-     2.082
-    ],
-    [
-     "2026-06-03",
-     2.153
-    ],
-    [
-     "2026-06-04",
-     2.122
-    ],
-    [
-     "2026-06-05",
-     2.101
-    ],
-    [
-     "2026-06-08",
-     2.161
-    ],
-    [
-     "2026-06-09",
-     2.063
-    ],
-    [
-     "2026-06-10",
-     2.048
-    ],
-    [
-     "2026-06-11",
-     2.053
-    ],
-    [
-     "2026-06-12",
-     1.953
-    ],
-    [
-     "2026-06-15",
-     1.899
-    ],
-    [
-     "2026-06-16",
-     1.9
-    ],
-    [
-     "2026-06-17",
-     1.866
-    ],
-    [
-     "2026-06-18",
-     1.827
-    ],
-    [
-     "2026-06-19",
-     1.834
-    ],
-    [
-     "2026-06-22",
-     1.823
-    ],
-    [
-     "2026-06-23",
-     1.8
-    ],
-    [
-     "2026-06-24",
-     1.752
-    ],
-    [
-     "2026-06-25",
-     1.686
-    ],
-    [
-     "2026-06-26",
-     1.69
-    ],
-    [
-     "2026-06-29",
-     1.691
-    ],
-    [
-     "2026-06-30",
-     1.693
-    ],
-    [
-     "2026-07-01",
-     1.745
-    ],
-    [
-     "2026-07-02",
-     1.805
-    ],
-    [
-     "2026-07-03",
-     1.744
-    ],
-    [
-     "2026-07-06",
-     1.767
-    ],
-    [
-     "2026-07-07",
-     1.777
-    ],
-    [
-     "2026-07-08",
-     1.858
-    ],
-    [
-     "2026-07-09",
-     1.903
-    ],
-    [
-     "2026-07-10",
-     1.897
-    ],
-    [
-     "2026-07-13",
-     1.922
-    ],
-    [
-     "2026-07-14",
-     2.037
-    ],
-    [
-     "2026-07-15",
-     2.025
-    ],
-    [
-     "2026-07-16",
-     2.013
-    ],
-    [
-     "2026-07-17",
-     2.032
-    ],
-    [
-     "2026-07-20",
-     2.088
-    ],
-    [
-     "2026-07-21",
-     2.07
-    ],
-    [
-     "2026-07-22",
-     2.094
-    ],
-    [
-     "2026-07-23",
-     2.089
-    ],
-    [
-     "2026-07-24",
-     2.081
-    ],
-    [
-     "2026-07-27",
-     2.019
-    ],
-    [
-     "2026-07-28",
-     1.922
-    ],
-    [
-     "2026-07-29",
-     1.962
-    ],
-    [
-     "2026-07-30",
-     2.037
-    ],
-    [
-     "2026-07-31",
-     2.008
-    ],
-    [
-     "2026-08-03",
-     1.946
-    ],
-    [
-     "2026-08-04",
-     1.96
-    ],
-    [
-     "2026-08-05",
-     1.904
-    ],
-    [
-     "2026-08-06",
-     1.909
-    ],
-    [
-     "2026-08-07",
-     1.944
-    ],
-    [
-     "2026-08-10",
-     1.956
-    ],
-    [
-     "2026-08-11",
-     2.042
-    ],
-    [
-     "2026-08-12",
-     2.03
-    ],
-    [
-     "2026-08-13",
-     2.03
-    ],
-    [
-     "2026-08-14",
-     2.03
-    ],
-    [
-     "2026-08-17",
-     2.068
-    ],
-    [
-     "2026-08-18",
-     2.167
-    ],
     [
      "2026-08-19",
      2.161
@@ -1511,23 +1012,27 @@
     [
      "2026-12-17",
      1.693
+    ],
+    [
+     "2026-12-18",
+     1.769
     ]
    ],
    "proj": {
-    "2026": 3.0,
-    "2027": 2.5,
-    "2028": 2.1
+    "2026": 3.1,
+    "2028": 2.3,
+    "2029": 2.0
    },
-   "proj_from": "2026-09-10",
+   "proj_from": "2026-12-17",
    "hicp_month": "2026-11",
    "hicp": 3.7,
-   "hicp_gap": 0.7
+   "hicp_gap": 0.6
   }
  },
  "pace_history": {
   "counts": {
    "due": {
-    "moved": 13,
+    "moved": 14,
     "held": 6,
     "reversed": 0
    },
@@ -1554,9 +1059,9 @@
     "p_slow": 0.163
    },
    "on_cadence_move": {
-    "g_dir": 0.481,
+    "g_dir": 0.483,
     "p_acc": 0.066,
-    "p_slow": 0.147
+    "p_slow": 0.142
    }
   },
   "cases": {
@@ -1592,7 +1097,8 @@
     "2025-01-30",
     "2025-03-06",
     "2025-04-17",
-    "2025-06-05"
+    "2025-06-05",
+    "2026-12-17"
    ]
   }
  },
@@ -3655,6 +3161,23 @@
     "c_down": 0.01,
     "c_hold": 0.04,
     "prev": 1
+   },
+   {
+    "date": "2026-12-17",
+    "outcome": 1,
+    "p": [
+     0.012,
+     0.08,
+     0.908
+    ],
+    "g_up": 0.52,
+    "g_down": 0.01,
+    "g_hold": 0.04,
+    "g_n": 8,
+    "c_up": 0.52,
+    "c_down": 0.01,
+    "c_hold": 0.13,
+    "prev": 0
    }
   ]
  }

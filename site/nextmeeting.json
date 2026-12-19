@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "next_meeting": {
   "date": "2027-02-04",
   "projection": false,
   "quiet_start": "2027-01-28",
   "window": [
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-19"
   ],
   "last_decision": 25,
   "last_decision_date": "2026-12-17"

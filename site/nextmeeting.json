@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "next_meeting": {
   "date": "2027-02-04",
   "projection": false,
   "quiet_start": "2027-01-28",
   "window": [
    "2026-12-17",
-   "2026-12-23"
+   "2026-12-24"
   ],
   "last_decision": 25,
   "last_decision_date": "2026-12-17"
@@ -371,9 +371,9 @@
     "cyc_down"
    ],
    "probs": {
-    "cut": 0.0868,
-    "hold": 0.8197,
-    "hike": 0.0935
+    "cut": 0.0696,
+    "hold": 0.2754,
+    "hike": 0.6549
    },
    "n": 122,
    "log_loss": 0.57,
@@ -425,9 +425,9 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.0064,
-    "hold": 0.9902,
-    "hike": 0.0034
+    "cut": 0.0138,
+    "hold": 0.9788,
+    "hike": 0.0075
    },
    "n": 122,
    "log_loss": 0.423,
@@ -455,9 +455,9 @@
     "hicp_gap"
    ],
    "probs": {
-    "cut": 0.0331,
-    "hold": 0.9513,
-    "hike": 0.0156
+    "cut": 0.0844,
+    "hold": 0.8547,
+    "hike": 0.0609
    },
    "n": 122,
    "log_loss": 0.414,
@@ -644,6 +644,18 @@
       "no_signal": 0.6174
      },
      "quote": "I’m wondering, is an interest rate, or a deposit rate, at 2.75% sufficient to deliver that outcome, or is there maybe a feeling in the Governing Council that more tightening may be needed next year, especially considering that 2029 is also the very long end of the medium term, if you want? … that we should stick to the principle of the measured approach for the moment and that we should also decide meeting by meeting and be data-dependent."
+    },
+    {
+     "date": "2026-12-24",
+     "speaker": "Isabel Schnabel",
+     "inst": "European Central Bank",
+     "type": "interview",
+     "title": "Interview with Frankfurter Allgemeine Zeitung",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+     "score": 1.7,
+     "next": null,
+     "pace": null,
+     "quote": "INTERVIEW Interview with Frankfurter Allgemeine Zeitung Interview with Isabel Schnabel, Member of the Executive Board of the ECB, conducted by Christian Siedenbiedel on 21 December 2026 24 December 2026 Ms Schnabel, you are leaving the ECB’s Executive Board on 3 January. … In December, on the basis of the new projections, we decided to raise interest rates again."
     }
    ],
    "g_up": 0.0,
@@ -654,8 +666,8 @@
    "n": 0
   },
   "hawk": {
-   "level": 0.0,
-   "change": 0.0
+   "level": 1.7,
+   "change": -0.38
   },
   "inflation": {
    "proj_date": "2026-12-17",
